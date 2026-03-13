@@ -1,0 +1,33 @@
+{
+  "name": "customer-support",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx ./src/server.ts",
+    "knex": "node --import tsx node_modules/knex/bin/cli.js",
+    "db:migrate": "knex migrate:latest",
+    "db:seed": "knex seed:run",
+    "db:reset": "knex migrate:rollback --all && knex migrate:latest && knex seed:run",
+    "build": "tsc"
+  },
+  "author": "Rafael Vaz",
+  "license": "ISC",
+  "type": "module",
+  "description": "RESTful API for customer and purchase management in the customer support system.",
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "knex": "^3.1.0",
+    "sqlite3": "^5.1.7",
+    "uuid": "^13.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.4.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,222 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Customer Support
+meta:
+  id: wrk_f92f6ca02f684af1aad9de3183ee828a
+  created: 1773276388099
+  modified: 1773276388099
+  description: ""
+collection:
+  - name: Customer
+    meta:
+      id: fld_d1ebfdf0b2334ab28f459755ff387f33
+      created: 1773276411708
+      modified: 1773277344756
+      sortKey: -1773276411708
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Create
+        meta:
+          id: req_da20e0eb4fe243eeae2bb9a16146fdd1
+          created: 1773276398936
+          modified: 1773277364254
+          isPrivate: false
+          description: ""
+          sortKey: -1773276416018
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"firstName": "Rafael",
+            	"lastName": "Vaz",
+            	"birthdate": "968419161898",
+            	"state": "Pernambuco",
+            	"email": "ferreira.vaz@live.com"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Index
+        meta:
+          id: req_79995aeffc1a42c8b9aababb44e34804
+          created: 1773277428265
+          modified: 1773277475362
+          isPrivate: false
+          description: ""
+          sortKey: -1773277428265
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE
+          }}/14969032-0a36-4971-ae50-6dd697a14042"
+        name: Show
+        meta:
+          id: req_188d5d4434654e91a4c1baa5ac05191c
+          created: 1773277498757
+          modified: 1773277818827
+          isPrivate: false
+          description: ""
+          sortKey: -1773277498757
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: customers
+  - name: Purchases
+    meta:
+      id: fld_40ace8b355a8482cbdc19d8ba165fdd8
+      created: 1773277844121
+      modified: 1773277868299
+      sortKey: -1773277844121
+      description: ""
+    children:
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Create
+        meta:
+          id: req_9a524afbc2dc45e0b039b318201b392c
+          created: 1773277873476
+          modified: 1773278188801
+          isPrivate: false
+          description: ""
+          sortKey: -1773277873476
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"customerId": "1fa4e345-4d24-4778-99a4-736c15278c5b",
+            	"product": "Caderno",
+            	"price": 35.50,
+            	"date": "1772670593749",
+            	"status": "em trânsito"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE }}"
+        name: Index
+        meta:
+          id: req_9d8c8009ab5445309f68623e762dd0d0
+          created: 1773278258287
+          modified: 1773278269080
+          isPrivate: false
+          description: ""
+          sortKey: -1773278258287
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _[''].BASE_URL }}/{{ _[''].RESOURCE
+          }}/customer/0a7e34de-8b6e-47bc-b269-8d18e6084743"
+        name: ShowByUser
+        meta:
+          id: req_fa0d8ade64b44807a69b9f1400dc412f
+          created: 1773278318185
+          modified: 1773278463444
+          isPrivate: false
+          description: ""
+          sortKey: -1773278318185
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.3.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+    environment:
+      "":
+        RESOURCE: purchases
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_1d384383029d863775ba9efab47ecbd8ff19829b
+    created: 1773276388105
+    modified: 1773276388105
+environments:
+  name: Base Environment
+  meta:
+    id: env_1d384383029d863775ba9efab47ecbd8ff19829b
+    created: 1773276388103
+    modified: 1773276831444
+    isPrivate: false
+  data:
+    "":
+      BASE_URL: localhost:3333
+  subEnvironments:
+    - name: Dev
+      meta:
+        id: env_5aab6eb593884d25833b84972fd2132f
+        created: 1773276689162
+        modified: 1773276778900
+        isPrivate: false
+        sortKey: 1773276689162
+      data:
+        BASE_URL: http://localhost:3333
+      color: "#31aa3f"
